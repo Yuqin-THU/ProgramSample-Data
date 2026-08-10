@@ -1,0 +1,34 @@
+schema_version: 1.0.0
+tables:
+  entity_period:
+    file: entity_period.parquet
+    primary_key:
+      - entity_id
+      - period
+    columns:
+      - name: entity_id
+        type: string
+        nullable: false
+        description: 实体的稳定示例标识符
+      - name: period
+        type: int64
+        nullable: false
+        description: 示例观测期
+      - name: value
+        type: double
+        nullable: false
+        description: 示例数值
+      - name: category
+        type: string
+        nullable: false
+        description: 示例类别
+        allowed_values:
+          - core
+          - other
+    summaries:
+      - column: entity_id
+        kind: distinct_count
+      - column: period
+        kind: min_max
+relationships: []
+

@@ -1,0 +1,12 @@
+program_id: example_data
+title: 示例数据产品
+status: active
+access:
+  classification: synthetic
+  redistributable: true
+recommended_release: null
+schema_version: 1.0.0
+tables:
+  - entity_period
+last_validation_at: null
+

@@ -1,0 +1,5 @@
+raw: data/raw
+working: data/working
+releases: data/releases
+exports: data/exports
+

@@ -1,0 +1,25 @@
+program_id: example_data
+title: 示例数据产品
+status: active
+canonical_format: parquet
+maintainers:
+  - data_owner
+access:
+  classification: synthetic
+  redistributable: true
+source:
+  source_id: synthetic_fixture
+pipeline:
+  - step_id: download
+    engine: python
+    script: code/python/01_download.py
+    required: true
+  - step_id: prepare
+    engine: python
+    script: code/python/02_prepare.py
+    required: true
+  - step_id: validate
+    engine: python
+    script: code/python/90_validate.py
+    required: true
+

@@ -1,0 +1,14 @@
+view_id: entity_period_core
+view_version: 1.0.0
+source_table: entity_period
+columns:
+  - entity_id
+  - period
+  - value
+filters:
+  - column: category
+    operator: eq
+    value: core
+format: dta
+output_name: entity_period_core.dta
+

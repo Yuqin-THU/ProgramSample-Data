@@ -1,0 +1,21 @@
+# 本地路径配置
+config/paths.yml
+
+# 大型或受限数据载荷
+data/raw/*
+data/working/*
+data/releases/*
+data/exports/*
+!data/raw/README.md
+!data/working/README.md
+!data/releases/README.md
+!data/exports/README.md
+
+# Python 运行环境和缓存
+.venv/
+__pycache__/
+*.py[cod]
+
+# 常见运行日志
+*.log
+
